@@ -1,0 +1,9 @@
+{
+  "name": "dsa-problems",
+  "version": "1.0.0",
+  "description": "DSA practice environment with built-in test runner",
+  "scripts": {
+    "test": "node runner.js",
+    "new": "node new-problem.js"
+  }
+}
